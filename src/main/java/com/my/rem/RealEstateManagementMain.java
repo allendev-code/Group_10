@@ -11,8 +11,7 @@ public class RealEstateManagementMain {
             JOptionPane.showMessageDialog(null, error, "Database Error", JOptionPane.ERROR_MESSAGE);
             return;
         }
-        java.awt.EventQueue.invokeLater(() -> {
-            new LoginFrame().setVisible(true);
-        });
+         LoginFrame app = new LoginFrame();
+         app.setVisible(true);
     }
 }
